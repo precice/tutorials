@@ -12,6 +12,6 @@ For new tutorials or tutorial cases:
 - [ ] I added/updated the tutorial `metadata.yaml`
 - [ ] I added tests in `tests/tests.yaml`
 - [ ] I submitted a pull request to the website with:
-   - An entry in [`_config.yaml`](https://github.com/precice/precice.github.io/blob/master/_config.yml)
-   - A [sidebar entry](https://github.com/precice/precice.github.io/blob/master/_data/sidebars/tutorial_sidebar.yml)
-   - An entry in the [tutorials overview](https://github.com/precice/precice.github.io/blob/master/content/tutorials/tutorials.md)
+   - Updated [`module.toml`](https://github.com/precice/precice.github.io/blob/master/config/_default/module.toml) (see [instructions](https://github.com/precice/precice.github.io#update-imported-documentation))
+   - A [sidebar entry](https://github.com/precice/precice.github.io/blob/master/data/sidebars/tutorials_sidebar.yml)
+   - An entry in the [tutorials overview](https://github.com/precice/precice.github.io/blob/master/content/tutorials/overview.md)
