@@ -18,11 +18,11 @@ jobs:
           ref: develop
       - name: Install Python dependencies
         run: pip install --user -r tests/requirements.txt
-      - name: Build serial matrix for release
+      - name: Build job matrix
         id: matrix
         working-directory: tests
         run: |
-          python3 prepare_matrix.py --suites release --mode serial --format=github > matrix.json
+          python3 prepare_matrix.py --suites release --mode parallel --format=github > matrix.json
           echo "matrix=$(cat matrix.json)" >> "$GITHUB_OUTPUT"
 
   run-system-tests:
